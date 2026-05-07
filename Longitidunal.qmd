@@ -1,1 +1,41 @@
+# Longitudinal study 
 
+In this section I would like to analyse and summarise a longitudinal study on housing inequality. As well as this, I will introduce the use of space for time to analyse housing inequalities.
+
+## Study 1: Longitudinal life course perspectives on housing inequality in young adulthood. 
+
+-   Attrition is problematic for two reasons: firstly, it reducesthe sample size for analysis, resulting in less precise inference and an inability to apply methods (such as multichannel sequence analysis) which require a long balanced panel of constant responses (Spallek et al., 2014). Secondly, individuals who drop out often differ systematically from those followed up and this differential attrition means that the fully observed longitudinal sample may, over time, become less representative of the target population
+
+-   
+
+## Study 2: Space for time
+
+## 
+
+-   Housing inequalities are often conceptualised either as an outcome of macro-economic processes, such as the [financialization](https://www.sciencedirect.com/topics/social-sciences/financialization) of the housing market ([Aalbers et al., 2017](https://www.sciencedirect.com/science/article/pii/S0264275123005395#bb0010)), or local spatial-temporal conditions through the lens of neighbourhood change, but few studies systematically connect the two. 
+
+-   Home ownership levels across a number of societies, such as [Japan](https://www.sciencedirect.com/topics/social-sciences/japan), the United Kingdom, the United States and [Australasia](https://www.sciencedirect.com/topics/earth-and-planetary-sciences/australasia) are declining.
+
+-    [García-Lamarca (2020)](https://www.sciencedirect.com/science/article/pii/S0264275123005395#bb0165) illustrates that the private rental sector in [Barcelona](https://www.sciencedirect.com/topics/social-sciences/barcelona), Spain is playing an increasing important role. These studies support the notion that a new generation of global institutional investors is emerging, edging out individuals from the market ([Smith et al., 2022](https://www.sciencedirect.com/science/article/pii/S0264275123005395#bb0385); [Christophers, 2021](https://www.sciencedirect.com/science/article/pii/S0264275123005395#bb0085)). Furthermore, weak regulation of tenure rights and rental prices enhance investment opportunities in purchasing homes for rental purposes ([Hochstenbach et al., 2020](https://www.sciencedirect.com/science/article/pii/S0264275123005395#bb0195):1626) and in this way no longer prioritise the general interests of urban society, but those of the market, as they seek to enhance private investment ([Cassiers & Kesteloot, 2012](https://www.sciencedirect.com/science/article/pii/S0264275123005395#bb0070):1917).
+
+-   The advantage of a longitudinal approach is that it is more likely to shed light on the structural mechanisms which contribute to widening inequalities which may facilitate or negatively impact processes of upward social mobility and socio-spatial polarisation.
+
+-   If we adopt a systemic perspective, housing inequalities can be conceived as a complex real-world phenomenon that emerges from the interactions between both macro-level factors such as globalisation, deregulation and financialization and micro-level factors such as house price, local employment opportunities and demography of residents. 
+
+-   this paper is useful because it shows the value of spatial-temporal analysis for housing inequality research. Rather than treating neighbourhoods as static units, it examines how neighbourhood conditions evolve over time in relation to wider housing policy change.
+
+-   Housing policies in the Netherlands are currently enacted predominantly at a national level, and in their current form, do not take path-dependent effects or the varying socio-spatial characteristics of neighbourhoods into account. Understanding path-dependent effects and local socio-spatial conditions should be key for policymakers, planners, and community stakeholders when [making decisions](https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/decision-making) about housing, as they need to consider the constraints and opportunities shaped by the past to create more sustainable and equitable neighbourhoods in the future.
+
+-   National housing policy can cause uneven local outcomes
+
+-   Dutch policy has increasingly favoured home ownership, wealthiest neighbourhoods benefit more from gains & rising home ownership
+
+-   A second relevant perspective is the spatial-temporal analysis of housing policy and neighbourhood inequality. Nelson, Warnier and Verma\'s study of Rotterdam is particularly relevant because it shows how national housing policy trends can produce uneven local outcomes. Their analysis argues that housing inequalities are shaped by the interaction between macro-level policy changes, such as the promotion of home ownership, and micro-level neighbourhood trajectories. This is important because housing disadvantage is not only experienced at the level of the household, but also through the neighbourhood contexts in which households are located. The finding that wealthier neighbourhoods benefited more from capital gains and rising home ownership highlights how housing policy can reproduce existing spatial inequalities. This connects closely to my own quantitative work on spatial inequality, where I examined how socio-economic and demographic patterns vary geographically.
+
+*Longitudinal life course perspectives on housing inequality in young adulthood*
+
+*Coulter, Rory, Bayrakdar, Sait and Berrington, Ann (2020) Longitudinal life course perspectives on housing inequality in young adulthood. Geography Compass, 14 (5), \[e12488\]. ([doi:10.1111/gec3.12488](http://dx.doi.org/10.1111/gec3.12488)).*
+
+*Housing inequalities: The space-time geography of housing policies*
+
+*Ruth Nelson, [Martijn Warnier](https://www.sciencedirect.com/author/22735522400/martijn-e-warnier), Trivik Verma*

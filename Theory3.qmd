@@ -1,1 +1,51 @@
+# Theory and research
 
+Spain
+
+-   The paper finds that housing value gains in Spain became increasingly polarised across space. More expensive places gained more, meaning households who already owned in high-value areas were better positioned to accumulate wealth.
+
+-   in societies where housing wealth is important for security, retirement, inheritance or family support, spatially uneven house price growth can deepen social inequalities.
+
+-   housing assets are even more fundamental to the longer-term structuring of inequalities. Through invivo transfers and especially inheritance (often taxed minimally), housing wealth is central to reproducing stratification across generations ([Druta and Ronald, 2017](https://journals.sagepub.com/doi/full/10.1177/0308518X241247738#bibr37-0308518X241247738); [Galster and Wessel, 2019](https://journals.sagepub.com/doi/full/10.1177/0308518X241247738#bibr51-0308518X241247738); [Worth, 2021](https://journals.sagepub.com/doi/full/10.1177/0308518X241247738#bibr124-0308518X241247738)). Homeownership facilitates wealth accumulation over the life-course ([Lersch and Dewilde, 2018](https://journals.sagepub.com/doi/full/10.1177/0308518X241247738#bibr73-0308518X241247738)) which is then commonly transferred to offspring. Given both inequalities in access to the housing market and stark variations in wealth accumulation among homeowners, divides are then reproduced -- and potentially intensified -- across generations.
+
+-   Spain is well above the EU and OECD average with levels of over 75% in 2020 ([OECD, 2023b](https://journals.sagepub.com/doi/full/10.1177/0308518X241247738#bibr85-0308518X241247738)). Secondly, the spread of homeownership has entrenched the home as the primary component of household wealth in Spain -- more than 80% for the lower 25th percentile -- with one of the highest wealth-to-income ratios, at almost seven times in 2020 ([Bank of Spain, 2023](https://journals.sagepub.com/doi/full/10.1177/0308518X241247738#bibr18-0308518X241247738)). Third, housing has been for decades an important financial and investment asset for households ([Torrado et al., 2020](https://journals.sagepub.com/doi/full/10.1177/0308518X241247738#bibr114-0308518X241247738)). For this reason, Spain has the highest proportion of vacant and secondary homes in the EU25
+
+-   The data was acquired from *Idealista*, Spain's largest real estate listing company capturing a vast majority of properties sold in Spain. The dataset provides average housing values per square metre at the level of census tracts (*secciones censales*) over the period 2012--2022, based on all listed properties within each tract.
+
+Arundel, Torrado and Duque-Calvache, "The spatial polarization of housing wealth accumulation across Spain," published in *Environment and Planning A: Economy and Space.*
+
+Ireland
+
+UK
+
+Housing inequality theory
+
+Japan
+
+-   Peoples' access to homeownership might be affected by both their parents' homeownership and their place of origin.
+
+-   Fukuda et al. are useful because they show how housing inequality can be inherited across generations. Adult children's access to homeownership is shaped not only by their own circumstances, but also by whether their parents owned their home. This supports a life course perspective, where housing outcomes are connected to family background and intergenerational support.
+
+-   The paper is especially relevant to my own spatial work because it shows that inherited housing inequality is also shaped by geography. Place of origin acts as an additional factor, meaning that housing advantage is not only transmitted through family tenure but also through the opportunities attached to where someone comes from.
+
+-   A key policy implication is that homeownership-focused housing policies may reinforce inequality if access to ownership depends on parental tenure and place of origin.\
+
+-   Methodologically, the paper is useful because it shows how housing inequality can be analysed through individual-level data and statistical modelling.
+
+-   Differences in housing inequality between a capital and a local city have also been found in Amsterdam and Rotterdam in the Netherlands ([Hochstenbach, 2018](https://www.sciencedirect.com/science/article/pii/S0264275124002786#bb0225); [Uitermark et al., 2023](https://www.sciencedirect.com/science/article/pii/S0264275124002786#bb0540)), 
+
+-   To summarize, in comparison with suburban development-based cities within East Asian countries, such as Bangkok, Mumbai, and Jakarta, Tokyo and Osaka might be characterized as gentrifying post-suburbanization cities ([Kidokoro, Matsuyuki, & Shima, 2022](https://www.sciencedirect.com/science/article/pii/S0264275124002786#bb0305); [Sho, 2022](https://www.sciencedirect.com/science/article/pii/S0264275124002786#bb0490)). Osaka has deteriorated further relative to Tokyo, especially following the oil shocks of the 1970s, and has been facing the "Tokyo problem," that is, the problem that Tokyo's primacy in national affairs creates for other cities in Japan ([Edgington, 2000](https://www.sciencedirect.com/science/article/pii/S0264275124002786#bb0095); [Hill & Fujita, 1995](https://www.sciencedirect.com/science/article/pii/S0264275124002786#bb0160); [Matthews, 2014](https://www.sciencedirect.com/science/article/pii/S0264275124002786#bb0360); [Sho, 2022](https://www.sciencedirect.com/science/article/pii/S0264275124002786#bb0490)). Our findings suggest that a clear inequity disparity between Tokyo and Osaka exists not only at the macro-level of urban development and construction but also at the micro-level of individual housing choices.
+
+![](images/japanstudy.jpg)
+
+*Inheriting housing inequality: Parental homeownership and place of origin as key factors for homeownership in Japanese metropolitan areas*
+
+*Author links open overlay panelRyo Fukuda ^a^, Kojiro Sho ^b^, Tetsuo Kidokoro ^c^, Hwajin Lim ^d#^*
+
+Finland
+
+-   Finland's Housing First model is relevant because it treats secure housing as the starting point for reducing disadvantage, rather than as a reward after other issues are resolved. This links to the PhD because it shows how housing can operate as a form of social infrastructure that affects wider inequalities
+
+-   Finland's recent rise in homelessness is linked to reductions in housing benefit. It shows that even successful housing systems are vulnerable to policy change.
+
+https://www.bigissue.com/news/housing/finland-homelessness-rising/

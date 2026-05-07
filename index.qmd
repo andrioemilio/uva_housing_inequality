@@ -1,9 +1,5 @@
 # Preface {.unnumbered}
 
-This is a Quarto book.
+This is a Quarto book listing my research and evaluation of topics that I have used to build a robust application to the University of Amsterdam Housing Inequality PhD program. The book interface is quite intuitive and simple to use. There will be discussion of my previous work, academic and research and how I can apply this to what I think is a suitable application.
 
-To learn more about Quarto books visit <https://quarto.org/docs/books>.
-
-```{r}
-1 + 1
-```
+Enjoy!

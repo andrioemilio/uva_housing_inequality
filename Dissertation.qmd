@@ -1,3 +1,41 @@
----
-title: "dissertation"
----
+# Dissertation
+
+In this section I will provide a summary of my dissertation project at the centre for advanced spatial analysis UCL.
+
+## Inspiration
+
+I was inspired to evaluate connection with the built environment and rough sleeping displacement. This came together through previous experience experimenting with the built environments role in equalities as well as lived experience through friends working for homeless and housing charities across London. As well as this, I thought my studies could provide an actual benefit to these charities in efforts to help and support rough sleepers.
+
+## Relevance
+
+My dissertation explored one of the most severe outcomes of housing inequality, rough sleeping. Examining how housing insecurity, policy failure and the built environment interact at a micro level in London I investigated the wider structural issues, notably rising rents, deprivation and inconsistent policy and evaluated this changing urban environments.
+
+A central part of my dissertation was translating a complex social issue into an operational research framework. I used StreetLink referral data, CHAIN data, borough boundaries, weather data and Google Street View imagery to analyse rough sleeping patterns across London. I then applied GIS, image segmentation, perceptual feature extraction, K-means clustering and Random Forest Regression to explore how urban features such as vegetation, pedestrian activity, visibility, shelter and perceived safety may influence where rough sleepers are found. This links closely to the PhD's requirement to operationalise dimensions of housing advantage and disadvantage, prepare and harmonise data, and use quantitative and spatial methods to examine housing-related inequality.
+
+Another key relevance is policy. Critically reviewing rough sleeping policy over the past two decades. Surmounting that interventions often fall short because they lack suitable accommodation, funding, collaboration, data quality and local understanding. Aliginig again to the PhD's focus on housing systems and policy change. Particularly that housing inequality is not only about individual choices, but about institutional, political and economic.
+
+## Plan
+
+My dissertation intended to explore rough sleeping housing policy and making effective decisions using novel data approaches incorporating the urban environment. An important aspect of the planning process to which I think is especially poignant towards my Phd application is analysing current and previous policy in the UK and specific to the subject area (London boroughs). Throughout this analysis it was therefore important to distinguish between country wide level policy and how specific environments will react, posing an initial hypothesis; how much impact can be achieved without specific city level intervention?
+
+A particular focus was based upon the 2010s conservative government with austerity. Within these years the previous policy that distinguished between housing and homelessness tended to merge the two together. Focusing upon housing and as a by-product this would then aid homelessness figures. The reality showed an adverse product, with inconsistent governments and further policy changing with new party leaders.
+
+The analysis further explored urban theory such as that of gentrification impact, gender specific policy and seasonality of approaches.
+
+## Contents
+
+![](images/contents.png)
+
+## Literature & policy review
+
+Below is a short snippet of my analysis: ![](images/effectofpolicy.png)
+
+![](images/stats.png)
+
+![](images/barriers.png)
+
+![](images/policy1.png)
+
+![](images/policy2.png)
+
+![](images/policy3.png){width="513" height="497"}

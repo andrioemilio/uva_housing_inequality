@@ -1,1 +1,6 @@
+# Quantitative Methods
 
+In this section I will give a short overview of exploratory quantitative analysis I wrote on defining the cultural divide between the north and south of the UK. If this can be quantified with data and appropriate analysis to establish such cultural feeling. \
+\
+In my Quantitative Methods module, I explored the relationship between spatial inequality and ethnic segregation through a study of the UK North-South divide. This involved translating a broad social geography question into a quantitative research design, using Census 2021 data and methods including OLS regression, MANOVA, correlation analysis and K-means clustering. It developed skills that are highly relevant to HOU-EQUAL: operationalising complex inequality concepts, working with spatially structured demographic data, testing relationships between place-based disadvantage and social outcomes, and critically reflecting on the limitations of quantitative models. This experience strengthened my interest in how geography, housing conditions and social inequality interact, particularly where spatial patterns may reinforce wider socio-economic divisions.\
+\

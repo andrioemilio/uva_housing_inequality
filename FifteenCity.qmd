@@ -1,1 +1,19 @@
+# Fifteen minute city
 
+I was particularly intrigued in this phd through my previous research and interest of health outcomes from the 15 minute city.
+
+With the 15 minute city framework, analysing accessibility to basic urban functions can show the impact housing, space, and the surrounding urban environment can impact health outcomes. As well as this, I am particularly interested in what policy has been used that has been influenced from the concept. Specifically what features of the urban environments constitutes that a population will have a better outcome. Situating housing and arrangement of living space and areas as just another feature in the urban environment which impacts health. A particular study that I analysed was that of Mouratidis (2026). Noting that studies that typically examine how accessibility differs from different groups of people with distinct socio-economic characteristics.
+
+-   Access to employment, education, healthcare, green space and transport can shape household outcomes and may reinforce wider inequalities
+
+-   only works when theory and methods are clearly defined
+
+-   housing together with accessibility to urban environments, so with this, look further upon housing policy, urban and planning policy impacts household outcomes too.
+
+-   Copenhagen case study shows that even with well developed sustainable mobility, spatial accessibility can still cluster.
+
+-   Uses GIS to develop methodology to analyse impact, notably green space, destinations and transport.
+
+*The 15-minute city revisited: A GIS approach to measuring, visualizing, and analyzing accessibility by proximity and by public transport supply*
+
+*Kostas Mouratidis*

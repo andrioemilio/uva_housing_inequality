@@ -1,0 +1,252 @@
+[
+  {
+    "objectID": "intro.html",
+    "href": "intro.html",
+    "title": "Introduction",
+    "section": "",
+    "text": "Overview\nI will be providing overviews in three sections; academia, professional & personal.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "summary.html",
+    "href": "summary.html",
+    "title": "Summary",
+    "section": "",
+    "text": "In summary, this book has no content whatsoever.\n\n1 + 1\n\n[1] 2",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Summary</span>"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "uva_housing_inequality",
+    "section": "",
+    "text": "Preface\nThis is a Quarto book listing my research and evaluation of topics that I have used to build a robust application to the University of Amsterdam Housing Inequality PhD program. The book interface is quite intuitive and simple to use. There will be discussion of my previous work, academic and research and how I can apply this to what I think is a suitable application.\nEnjoy!",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "FifteenCity.html",
+    "href": "FifteenCity.html",
+    "title": "Fifteen minute city",
+    "section": "",
+    "text": "I was particularly intrigued in this phd through my previous research and interest of health outcomes from the 15 minute city.\nWith the 15 minute city framework, analysing accessibility to basic urban functions can show the impact housing, space, and the surrounding urban environment can impact health outcomes. As well as this, I am particularly interested in what policy has been used that has been influenced from the concept. Specifically what features of the urban environments constitutes that a population will have a better outcome. Situating housing and arrangement of living space and areas as just another feature in the urban environment which impacts health. A particular study that I analysed was that of Mouratidis (2026). Noting that studies that typically examine how accessibility differs from different groups of people with distinct socio-economic characteristics.\n\nAccess to employment, education, healthcare, green space and transport can shape household outcomes and may reinforce wider inequalities\nonly works when theory and methods are clearly defined\nhousing together with accessibility to urban environments, so with this, look further upon housing policy, urban and planning policy impacts household outcomes too.\nCopenhagen case study shows that even with well developed sustainable mobility, spatial accessibility can still cluster.\nUses GIS to develop methodology to analyse impact, notably green space, destinations and transport.\n\nThe 15-minute city revisited: A GIS approach to measuring, visualizing, and analyzing accessibility by proximity and by public transport supply\nKostas Mouratidis",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Fifteen minute city</span>"
+    ]
+  },
+  {
+    "objectID": "intro.html#academica",
+    "href": "intro.html#academica",
+    "title": "Introduction",
+    "section": "Academica",
+    "text": "Academica\nI began exploring housing and inequalities within my masters degree at the Bartlett school of built environment. In my quantitative methods module, my professor, Hannah Fry inspired me to explore topics that particularly interest me and how data can be used to support or reject pre-conceived hypotheses. This led me to draw upon my personal background coming from the north or England. In the UK there is a large cultural shift within the North and South. As such, I wanted to explore if this can be reinforced with data, higher education, attainment and even housing as it was widely regarded that the south receives a larger focus. After this, I had then began thinking about topics to explore within my Msc dissertation. My flatmate at the time worked in homelessness and housing research and within commuting to university in London I recognised that rough sleepers had began to populate around the highly crowded environment of central London. This led me to incorporate the built environment and how different spatial areas can be used to understand rough sleeping populations and create the best interventions to support them. It was imperative to distinguish that these rough sleepers are not homogeneous and that different factors have led to them becoming homeless. As such, it was of great importance for me to detail housing / rough sleeping policy and evaluate them through the lens of different populations whether being based on ethnicity, gender, health & sexuality. Since then I have explored other urban studies regarding gentrification, 15 minute city and its role in population health and spatial analysis.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "intro.html#professional",
+    "href": "intro.html#professional",
+    "title": "Introduction",
+    "section": "Professional",
+    "text": "Professional\nTo get work experience and explore the field further I secured a part time job being a data researcher for a startup. This job trained me in to dealing with data appropriately, researching data, transforming pinpoiting issues in methodologies and presenting these to customer. With this experience in public sector data I began my graduate role working as an insight analysis for Imperial college London. This role trained me in presenting and data visualisation tools as well as making sure I protected information. As well as this, as I was tasked with freedom of information requests I began to discover the inequality in employment as well as higher educated persons from under-represented groups. Something that I would further explore academically in my masters programme. After this I began working for the british railway tackling the busiest tracks in the country, kent and sussex. In this role I began presenting to many people and had to learn approaches in which my understanding could be easily translated and made useful to making further decisions. It was in this role where I saw the benefits of geospatial analysis to drive forward decisions. I suggested and successfully provided visualisations of the railway to which inspired me to explore this in my masters studies. Lastly, since graduated I gained experience as a scientific officer. The role pertained to me gathering and retrieving information in systematic reviews of academic papers for soil and carbon studies under the direction of my managers who hold Phds. An approach that was consistent in many of these studies was a space for time approach in studies which I can see being a worthwhile use towards this programme.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "intro.html#personal",
+    "href": "intro.html#personal",
+    "title": "Introduction",
+    "section": "Personal",
+    "text": "Personal\nI have been reminded of inequalities in socio-economic throughout my life. Since being from an ethnic-minority background, gay and living in one of the most deprived areas of England. This realities for me were only discovered through lived experience. Whether this being moving to cities such as London and Leeds where opportunities seemed much more feasible, or within the workplace where I would be the only ethnic minority. I have used projects in academia to show how data can be used to prove inequalities and how current interventions can be further used through the lived experience of those in lower decile areas to improve policy and interventions.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "Dissertation.html",
+    "href": "Dissertation.html",
+    "title": "Dissertation",
+    "section": "",
+    "text": "Inspiration\nI was inspired to evaluate connection with the built environment and rough sleeping displacement. This came together through previous experience experimenting with the built environments role in equalities as well as lived experience through friends working for homeless and housing charities across London. As well as this, I thought my studies could provide an actual benefit to these charities in efforts to help and support rough sleepers.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Dissertation</span>"
+    ]
+  },
+  {
+    "objectID": "Dissertation.html#relevance",
+    "href": "Dissertation.html#relevance",
+    "title": "Dissertation",
+    "section": "Relevance",
+    "text": "Relevance\nMy dissertation explored one of the most severe outcomes of housing inequality, rough sleeping. Examining how housing insecurity, policy failure and the built environment interact at a micro level in London I investigated the wider structural issues, notably rising rents, deprivation and inconsistent policy and evaluated this changing urban environments.\nA central part of my dissertation was translating a complex social issue into an operational research framework. I used StreetLink referral data, CHAIN data, borough boundaries, weather data and Google Street View imagery to analyse rough sleeping patterns across London. I then applied GIS, image segmentation, perceptual feature extraction, K-means clustering and Random Forest Regression to explore how urban features such as vegetation, pedestrian activity, visibility, shelter and perceived safety may influence where rough sleepers are found. This links closely to the PhD’s requirement to operationalise dimensions of housing advantage and disadvantage, prepare and harmonise data, and use quantitative and spatial methods to examine housing-related inequality.\nAnother key relevance is policy. Critically reviewing rough sleeping policy over the past two decades. Surmounting that interventions often fall short because they lack suitable accommodation, funding, collaboration, data quality and local understanding. Aliginig again to the PhD’s focus on housing systems and policy change. Particularly that housing inequality is not only about individual choices, but about institutional, political and economic.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Dissertation</span>"
+    ]
+  },
+  {
+    "objectID": "Dissertation.html#plan",
+    "href": "Dissertation.html#plan",
+    "title": "Dissertation",
+    "section": "Plan",
+    "text": "Plan\nMy dissertation intended to explore rough sleeping housing policy and making effective decisions using novel data approaches incorporating the urban environment. An important aspect of the planning process to which I think is especially poignant towards my Phd application is analysing current and previous policy in the UK and specific to the subject area (London boroughs). Throughout this analysis it was therefore important to distinguish between country wide level policy and how specific environments will react, posing an initial hypothesis; how much impact can be achieved without specific city level intervention?\nA particular focus was based upon the 2010s conservative government with austerity. Within these years the previous policy that distinguished between housing and homelessness tended to merge the two together. Focusing upon housing and as a by-product this would then aid homelessness figures. The reality showed an adverse product, with inconsistent governments and further policy changing with new party leaders.\nThe analysis further explored urban theory such as that of gentrification impact, gender specific policy and seasonality of approaches.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Dissertation</span>"
+    ]
+  },
+  {
+    "objectID": "Dissertation.html#contents",
+    "href": "Dissertation.html#contents",
+    "title": "Dissertation",
+    "section": "Contents",
+    "text": "Contents",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Dissertation</span>"
+    ]
+  },
+  {
+    "objectID": "Dissertation.html#literature-policy-review",
+    "href": "Dissertation.html#literature-policy-review",
+    "title": "Dissertation",
+    "section": "Literature & policy review",
+    "text": "Literature & policy review\nBelow is a short snippet of my analysis:",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Dissertation</span>"
+    ]
+  },
+  {
+    "objectID": "Quantmethods.html",
+    "href": "Quantmethods.html",
+    "title": "Quantitative Methods",
+    "section": "",
+    "text": "In this section I will give a short overview of exploratory quantitative analysis I wrote on defining the cultural divide between the north and south of the UK. If this can be quantified with data and appropriate analysis to establish such cultural feeling.\n\nIn my Quantitative Methods module, I explored the relationship between spatial inequality and ethnic segregation through a study of the UK North-South divide. This involved translating a broad social geography question into a quantitative research design, using Census 2021 data and methods including OLS regression, MANOVA, correlation analysis and K-means clustering. It developed skills that are highly relevant to HOU-EQUAL: operationalising complex inequality concepts, working with spatially structured demographic data, testing relationships between place-based disadvantage and social outcomes, and critically reflecting on the limitations of quantitative models. This experience strengthened my interest in how geography, housing conditions and social inequality interact, particularly where spatial patterns may reinforce wider socio-economic divisions.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Quantitative Methods</span>"
+    ]
+  },
+  {
+    "objectID": "Gentrification.html",
+    "href": "Gentrification.html",
+    "title": "Gentrification",
+    "section": "",
+    "text": "In this section I will give a short overview of an academic report I wrote comparing views of gentrification and use this to support my knowledge of urban analysis and importantly how this relates to housing policy and inequalities of populations.\n\nContext\nWithin the urban theory module of my masters I wrote two reports, the first was a socio spatial analysis of two neighbourhoods in my hometown, showing how features of an environment could effect deprivation in these areas. The latter assignment focused on spatial elements to predict gentrification.\nit explored how housing-related change can be measured, predicted, and critically interpreted across urban space. , I examined how machine learning, GIS, census data, housing indicators, planning data and population movement data can be combined to identify patterns of neighbourhood change.\nA key finding from my report was that housing inequality cannot be understood through one single indicator. Gentrification, for example, involves changes in house prices, income, tenure, redevelopment, population movement, local policy and neighbourhood perception. This links closely to the PhD's aim to operationalise multiple dimensions of housing advantage and disadvantage across different national contexts. My report also highlighted the value of longitudinal and spatial analysis, particularly in understanding how neighbourhood change develops over time and how geographical context shapes unequal outcomes.\nThe report:\n\nThis report analyses Yee & Dennets study, employing its epistemological paradigm and quantitative measures to predict gentrification patterns. It will then evaluate its effectiveness towards the project scope.\nCorrespondence to positivism is clearly shown and utilised to an impressive ability. Aiming to use machine learning algorithms to discern the gentrification patterns; with a sheer focus on replicating this for more geographic areas/topics at hand.  'Positivist theory are often stated quantitatively, where functional relationships can be derived between causal and explanatory factors (independent variables) and outcomes (dependent variables)' (Kong et al, 2019). The authors depict a heavy reliance on quantitative analysis and secondary data. Using empirical data coincides with the urban ecology from the Chicago school (Parl & Burgess, 1925) 'complex social phenomena are by understood by observing the effects of those actions.' (Bhattacherjee, 2012) as well as the space syntax (Hillier, 1996).  Inferring an 'objective reality' (Platt and Can-Traunmuller, 1970) from the text with the use of 'empirical data and objective indicators',  a symbol of positivist epistemology.\nWith focus on gentrification in urban areas, this paper seeks to create a replicable tool for analysis through the use of a mixed methods (Berta et al, 2016) design. This tool is built upon a multidimensional framework and the use of quantitative methods. Within their literature review it is stated the challenges of predicting 'future trajectories of neighbourhood change' . Previous cases akin to gentrification such as San Francisco and New York are mentioned, showing they seek to develop an 'objective evidence base' (Sonoda, 2020). Moreover, Yee & Dennets denotation that gentrification is a 'wicked case' tells the complexity of the topic; creating a machine learning process with multiple quantitative measures to predict future gentrification areas. Again, aligning with positivism with its preference for 'quantitative methodologies.' (Kong et al, 2019). Developing their aims to not only give a comprehensive analysis of gentrification across London boroughs, but a ML tool that is applicable to predict for many urban disparity topics.\nThe authors provide that the case of London is an ideal area to base this design upon as this where terms beginnings 'originated' and is widely known (Hill, 2016).\nIndeed, Yee and Dennet understand that there has been a lack of bespoke focus upon creating a tool for gentrification. As well as this, they tell 'only a partial picture of gentrification' has been made and further extrapolate by giving an indication of different terms of gentrification. They paramount that this replicable machine learning tool will be transferable to other data sources that can apply to differing locations and subject matters.  Yet, a heavy focus on qualitative measures can result in 'ecological fallacy' (Pearce, 2000).\nThroughout the paper neighbourhood characteristics (Weckroth et al, 2022) and data used have been shown within its step-by-step process to create a spatial analysis. Neighbourhood characteristics in the data are told as the ONS census (LSOAs, socio-economic makeups of neighbourhoods & local housing characteristics), GLAs (prediction in planning permissions) and CDRC's (population movements) depict the intricacies required for such a tool.\nNeighbourhood effect theory is witnessed by measures, confounders, mediators and moderators (van Ham et al, 2012). These can be found as modifiers being the local urban policy, mediators the act on individual outcomes (not all in the LSOA's are the same and thus will experience gentrification), confounders being wider issues (incumbent upgrading, class and cultural activities of subset populations in an area) (Atkinson, 1997) and causations being found in 'spatial data and longitudinal research' (achieving this in their GIS methods and historical data).\nThe authors show consideration of factors that constitute gentrification to which in their methodology is taken and defined from previous work by Reades et al. (2019) and Owens (2012) as 'median house price, income…'. It is discussed that the different types of gentrification have altering increments of predicted change.  Still, gentrifying LSOAs were found to comprise around 15% of all LSOAs in London and this seems to be reinforced by previous empirical evidence from Lees and Butler (2016). Furthermore, the use of GIS maps shows these significant geographical disparities within London boroughs. This, in turn validates findings 'through multiple socio-economic factors' (Biondi. 2021).\nThe results gives incentive to the factors that have changed the process of gentrification in the areas. The defined 'super-gentrification' in Parsons green for example due to its 'iceberg houses' is at a different level compared to Newham Norths 'marginal gentrification'  driven by redevelopment projects.   Moreover, as it is reinforced by the authors that 'neighbourhood change is a defining feature of the urban landscape'.  Proven alongside previous research in that gentrification is just 'one sub-typology of change'.\nThe findings give a contextual understanding of some of the features that will affect gentrification and predict changes for the future. As a by-product this research generates 'causal hypotheses' that may explain how urban density may be linked to housing cost disadvantage (Van Ham, 2012). This can be used to design more focused, targeted research studies. In turn, the diverse perspectives, holistic analysis and prediction of patterns for future reference in this study all give power to the model created.\nPossible limitations found by the authors is that there is a reliance on further study in the census 2021 data to further prove results.  Inclination to this in that ONS data had changed from 2011 to 2016 a resource of the UK not elsewhere. Geographical contexts (like Singapore mentioned) will have their own data to coincide, yet, other locations be limited of the availably of gentrification factor data. Alongside this, as gentrification terminology develops over time (Fino, 2022) factors now may not be relevant  factors in the future, this must be still researched and backed by empirical evidence.\nMoreover some missing cofounders may be implemented to clarify results, they might not fully encapsulate the human experiences' (Houghton, 2011) for example covid may factor in 2021 data (Biondi, 2021) .\nAdding to this the ecological analysis can cause conclusions about individual units based on group-level data leading to spurious associations , inaccurate predications and aggregate biases (Pearce, 2000).\nIn all, the paper creates a qualitative model in which the impacts of gentrification and mapped the factors to predict occurrence of future subsets of gentrification. Reinforcing points made with previous analysis and literature.  It also gives insight on how this can be transferred to altering questions and hypotheses around urban disparities in mentioning incumbent upgrading and urbanisation.  For further analysis, use of more historical data with precise research on factors that affect gentrification in the specific time may be employed. As well as Incorporation of community perspectives (Ethin, 2017) and advancements of machine learning tools (Razzhigaeva, 2023).",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Gentrification</span>"
+    ]
+  },
+  {
+    "objectID": "Theory3.html",
+    "href": "Theory3.html",
+    "title": "Theory and research",
+    "section": "",
+    "text": "Spain\n\nThe paper finds that housing value gains in Spain became increasingly polarised across space. More expensive places gained more, meaning households who already owned in high-value areas were better positioned to accumulate wealth.\nin societies where housing wealth is important for security, retirement, inheritance or family support, spatially uneven house price growth can deepen social inequalities.\nhousing assets are even more fundamental to the longer-term structuring of inequalities. Through invivo transfers and especially inheritance (often taxed minimally), housing wealth is central to reproducing stratification across generations (Druta and Ronald, 2017; Galster and Wessel, 2019; Worth, 2021). Homeownership facilitates wealth accumulation over the life-course (Lersch and Dewilde, 2018) which is then commonly transferred to offspring. Given both inequalities in access to the housing market and stark variations in wealth accumulation among homeowners, divides are then reproduced – and potentially intensified – across generations.\nSpain is well above the EU and OECD average with levels of over 75% in 2020 (OECD, 2023b). Secondly, the spread of homeownership has entrenched the home as the primary component of household wealth in Spain – more than 80% for the lower 25th percentile – with one of the highest wealth-to-income ratios, at almost seven times in 2020 (Bank of Spain, 2023). Third, housing has been for decades an important financial and investment asset for households (Torrado et al., 2020). For this reason, Spain has the highest proportion of vacant and secondary homes in the EU25\nThe data was acquired from Idealista, Spain’s largest real estate listing company capturing a vast majority of properties sold in Spain. The dataset provides average housing values per square metre at the level of census tracts (secciones censales) over the period 2012–2022, based on all listed properties within each tract.\n\nArundel, Torrado and Duque-Calvache, “The spatial polarization of housing wealth accumulation across Spain,” published in Environment and Planning A: Economy and Space.\nIreland\nUK\nHousing inequality theory\nJapan\n\nPeoples’ access to homeownership might be affected by both their parents’ homeownership and their place of origin.\nFukuda et al. are useful because they show how housing inequality can be inherited across generations. Adult children’s access to homeownership is shaped not only by their own circumstances, but also by whether their parents owned their home. This supports a life course perspective, where housing outcomes are connected to family background and intergenerational support.\nThe paper is especially relevant to my own spatial work because it shows that inherited housing inequality is also shaped by geography. Place of origin acts as an additional factor, meaning that housing advantage is not only transmitted through family tenure but also through the opportunities attached to where someone comes from.\nA key policy implication is that homeownership-focused housing policies may reinforce inequality if access to ownership depends on parental tenure and place of origin.\n\nMethodologically, the paper is useful because it shows how housing inequality can be analysed through individual-level data and statistical modelling.\nDifferences in housing inequality between a capital and a local city have also been found in Amsterdam and Rotterdam in the Netherlands (Hochstenbach, 2018; Uitermark et al., 2023), \nTo summarize, in comparison with suburban development-based cities within East Asian countries, such as Bangkok, Mumbai, and Jakarta, Tokyo and Osaka might be characterized as gentrifying post-suburbanization cities (Kidokoro, Matsuyuki, & Shima, 2022; Sho, 2022). Osaka has deteriorated further relative to Tokyo, especially following the oil shocks of the 1970s, and has been facing the “Tokyo problem,” that is, the problem that Tokyo’s primacy in national affairs creates for other cities in Japan (Edgington, 2000; Hill & Fujita, 1995; Matthews, 2014; Sho, 2022). Our findings suggest that a clear inequity disparity between Tokyo and Osaka exists not only at the macro-level of urban development and construction but also at the micro-level of individual housing choices.\n\n\nInheriting housing inequality: Parental homeownership and place of origin as key factors for homeownership in Japanese metropolitan areas\nAuthor links open overlay panelRyo Fukuda a, Kojiro Sho b, Tetsuo Kidokoro c, Hwajin Lim d#\nFinland\n\nFinland’s Housing First model is relevant because it treats secure housing as the starting point for reducing disadvantage, rather than as a reward after other issues are resolved. This links to the PhD because it shows how housing can operate as a form of social infrastructure that affects wider inequalities\nFinland’s recent rise in homelessness is linked to reductions in housing benefit. It shows that even successful housing systems are vulnerable to policy change.\n\nhttps://www.bigissue.com/news/housing/finland-homelessness-rising/",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Theory and research</span>"
+    ]
+  },
+  {
+    "objectID": "Longitidunal.html",
+    "href": "Longitidunal.html",
+    "title": "Longitudinal study",
+    "section": "",
+    "text": "Study 1: Longitudinal life course perspectives on housing inequality in young adulthood.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Longitudinal study</span>"
+    ]
+  },
+  {
+    "objectID": "Longitidunal.html#study-1-longitudinal-life-course-perspectives-on-housing-inequality-in-young-adulthood.",
+    "href": "Longitidunal.html#study-1-longitudinal-life-course-perspectives-on-housing-inequality-in-young-adulthood.",
+    "title": "Longitudinal study",
+    "section": "",
+    "text": "Attrition is problematic for two reasons: firstly, it reducesthe sample size for analysis, resulting in less precise inference and an inability to apply methods (such as multichannel sequence analysis) which require a long balanced panel of constant responses (Spallek et al., 2014). Secondly, individuals who drop out often differ systematically from those followed up and this differential attrition means that the fully observed longitudinal sample may, over time, become less representative of the target population",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Longitudinal study</span>"
+    ]
+  },
+  {
+    "objectID": "Longitidunal.html#study-2-space-for-time",
+    "href": "Longitidunal.html#study-2-space-for-time",
+    "title": "Longitudinal study",
+    "section": "Study 2: Space for time",
+    "text": "Study 2: Space for time",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Longitudinal study</span>"
+    ]
+  },
+  {
+    "objectID": "Longitidunal.html#section",
+    "href": "Longitidunal.html#section",
+    "title": "Longitudinal study",
+    "section": "",
+    "text": "Housing inequalities are often conceptualised either as an outcome of macro-economic processes, such as the financialization of the housing market (Aalbers et al., 2017), or local spatial-temporal conditions through the lens of neighbourhood change, but few studies systematically connect the two. \nHome ownership levels across a number of societies, such as Japan, the United Kingdom, the United States and Australasia are declining.\n García-Lamarca (2020) illustrates that the private rental sector in Barcelona, Spain is playing an increasing important role. These studies support the notion that a new generation of global institutional investors is emerging, edging out individuals from the market (Smith et al., 2022; Christophers, 2021). Furthermore, weak regulation of tenure rights and rental prices enhance investment opportunities in purchasing homes for rental purposes (Hochstenbach et al., 2020:1626) and in this way no longer prioritise the general interests of urban society, but those of the market, as they seek to enhance private investment (Cassiers & Kesteloot, 2012:1917).\nThe advantage of a longitudinal approach is that it is more likely to shed light on the structural mechanisms which contribute to widening inequalities which may facilitate or negatively impact processes of upward social mobility and socio-spatial polarisation.\nIf we adopt a systemic perspective, housing inequalities can be conceived as a complex real-world phenomenon that emerges from the interactions between both macro-level factors such as globalisation, deregulation and financialization and micro-level factors such as house price, local employment opportunities and demography of residents. \nthis paper is useful because it shows the value of spatial-temporal analysis for housing inequality research. Rather than treating neighbourhoods as static units, it examines how neighbourhood conditions evolve over time in relation to wider housing policy change.\nHousing policies in the Netherlands are currently enacted predominantly at a national level, and in their current form, do not take path-dependent effects or the varying socio-spatial characteristics of neighbourhoods into account. Understanding path-dependent effects and local socio-spatial conditions should be key for policymakers, planners, and community stakeholders when making decisions about housing, as they need to consider the constraints and opportunities shaped by the past to create more sustainable and equitable neighbourhoods in the future.\nNational housing policy can cause uneven local outcomes\nDutch policy has increasingly favoured home ownership, wealthiest neighbourhoods benefit more from gains & rising home ownership\nA second relevant perspective is the spatial-temporal analysis of housing policy and neighbourhood inequality. Nelson, Warnier and Verma's study of Rotterdam is particularly relevant because it shows how national housing policy trends can produce uneven local outcomes. Their analysis argues that housing inequalities are shaped by the interaction between macro-level policy changes, such as the promotion of home ownership, and micro-level neighbourhood trajectories. This is important because housing disadvantage is not only experienced at the level of the household, but also through the neighbourhood contexts in which households are located. The finding that wealthier neighbourhoods benefited more from capital gains and rising home ownership highlights how housing policy can reproduce existing spatial inequalities. This connects closely to my own quantitative work on spatial inequality, where I examined how socio-economic and demographic patterns vary geographically.\n\nLongitudinal life course perspectives on housing inequality in young adulthood\nCoulter, Rory, Bayrakdar, Sait and Berrington, Ann (2020) Longitudinal life course perspectives on housing inequality in young adulthood. Geography Compass, 14 (5), [e12488]. (doi:10.1111/gec3.12488).\nHousing inequalities: The space-time geography of housing policies\nRuth Nelson, Martijn Warnier, Trivik Verma",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Longitudinal study</span>"
+    ]
+  },
+  {
+    "objectID": "Ethnographic.html",
+    "href": "Ethnographic.html",
+    "title": "Motivation",
+    "section": "",
+    "text": "Intro\nMy interest in this project comes from an initial curiousity in how inequality is shaped by place, access and the urban environment; ultimately how data can be used to display these patterns. Fortunately, through previous study during my masters programme at UCL I was giventhe autonomy to develop projects around this interest. Only increasing my appetite for further rigorous PhD level study. Alongside this, my processional background in analysis, GIS visualisation and research has prepared me to work with complex information and transform this into clear narratives surmounting to effective solutions. Therefore, I intend to show through this motivation my research, experience and skills that I will use in the programme. A project portfolio to track my research, previous experience and skillset developed in R studio can be viewed here:",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Motivation</span>"
+    ]
+  },
+  {
+    "objectID": "Ethnographic.html#academic-study",
+    "href": "Ethnographic.html#academic-study",
+    "title": "Motivation",
+    "section": "Academic study",
+    "text": "Academic study\nFirst, my dissertation project set to explore a severe outcome of housing inequality, rough sleeping and homelessness. When commuting to university in the highly populated central London, I witnessed a migration of rough sleepers in the area. I wanted to understand what made such location attractive and safe for a population and identify what features of the urban environment were perceived as safe. In turn, the dissertation intended to evaluate rough sleeping housing policy as well as using novel data approaches incorporating the urban environment to improve current processes.\n\nTheoretical engagement\nPrior research that explicitly correlated the relationship of this was sparse. As such, examining how housing insecurity, policy failure and the built environment interact at a micro level in London was imperative to establish a methodology to appropriately fit the project scope. Critically reviewing rough sleeping policy over the past two decades resulted in key findings that interventions often fall short because they lack suitable accommodation, funding, collaboration, data quality and local understanding.\n\n\nCollaboration, problem solving\nThe project would not have been as strong without the input of London homelessness and housing charities, namely Thames Reach. Direct communication with Thames Reach gave me a better understanding of the local context and the realities behind already researched data. I also was given access to highly relevant gis in which I could derive features of the built environment where rough sleepers were reported. This made sure the project stayed connected to real housing and homelessness challenges. In a similar vein, my dissertation tutor Max Nathan, a professor of economic geography helped me shape how spatial data can be used to understand urban inequality while still keeping focus of social and policy context.\nA significant spike of rough sleeping counts were under 2010s conservative government policy with austerity. Previous policy that distinguished between housing and homelessness had now blurred the relationship between housing and homelessness policy. Focusing on housing and as a by-product this would then aid homelessness. The reality showed an adverse product, with inconsistent governments and further policy changing with party leaders.\n\n\nQuantitative, GIS, large data skills\nA central part of my dissertation was translating a complex social issue into an operational research framework. I used StreetLink referral data, CHAIN data, borough boundaries, weather data and Google Street View imagery to analyse rough sleeping patterns across London. Using software such as QGIS, R & python libraries, I then applied GIS, image segmentation, perceptual feature extraction, K-means clustering and Random Forest Regression. A mixed methods approach to explore how urban features such as vegetation, pedestrian activity, visibility and perceived safety may influence where rough sleepers are found.\n\n\nUrban studies, experience with spatial analysis\nBuilding on this, In my Quantitative Methods module, I explored in ways that culturally feeling of the UK North-South divide can be proven with spatial analysis. Posing a question Is there evidence of the'North-South divide' within segregated ethnic groups? Exploring the relationship between spatial inequality and ethnic segregation. Using Census 2021 data and methods including OLS regression, MANOVA, correlation analysis and K-means clustering.\nIn another module, urban theory I wrote two reports that widened my understanding of the role of housing in inequalities across societies. The first was a socio spatial analysis of two neighbourhoods in my hometown, showing how features of an environment could effect deprivation in these areas. The latter assignment focused on spatial elements to predict gentrification. Exploring how housing-related change can be measured and critically interpreted across urban space.\nA key finding from my report was that housing inequality cannot be understood through one single indicator. Gentrification involves changes in many facets and housing inequality should not be oversimplified to few considerations in model development. Lastly, findings also highlighted the value of longitudinal and spatial analysis in understanding how neighbourhood change develops over time. If geographical context shapes unequal outcomes, an understanding of how and populations most sensitive is imperative to drive effective policy.",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Motivation</span>"
+    ]
+  },
+  {
+    "objectID": "Ethnographic.html#research",
+    "href": "Ethnographic.html#research",
+    "title": "Motivation",
+    "section": "Research",
+    "text": "Research\nTo",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Motivation</span>"
+    ]
+  },
+  {
+    "objectID": "Ethnographic.html#methods",
+    "href": "Ethnographic.html#methods",
+    "title": "Motivation",
+    "section": "Methods",
+    "text": "Methods",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Motivation</span>"
+    ]
+  },
+  {
+    "objectID": "Ethnographic.html#work-experience",
+    "href": "Ethnographic.html#work-experience",
+    "title": "Motivation",
+    "section": "Work experience",
+    "text": "Work experience",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Motivation</span>"
+    ]
+  },
+  {
+    "objectID": "Ethnographic.html#closing",
+    "href": "Ethnographic.html#closing",
+    "title": "Motivation",
+    "section": "Closing",
+    "text": "Closing",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Motivation</span>"
+    ]
+  }
+]
